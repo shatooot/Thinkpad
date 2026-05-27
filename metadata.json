@@ -1,0 +1,6 @@
+{
+  "name": "NoteSync Pro",
+  "description": "A collaborative markdown notepad with calendar sync, voice/video notes, transcription, and mind maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

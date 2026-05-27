@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Stylized Shadow for Depth -->
+    <path
+        android:fillColor="#15000000"
+        android:pathData="M32 36 h44 v44 h-44 z" />
+
+    <!-- Notebook Base Frame -->
+    <path
+        android:fillColor="#F7F5F0"
+        android:pathData="M28 24 c-2.2 0 -4 1.8 -4 4 v52 c0 2.2 1.8 4 4 4 h52 c2.2 0 4 -1.8 4 -4 v-52 c0 -2.2 -1.8 -4 -4 -4 H28 z" />
+
+    <!-- Binder Rings (Espresso color highlight) -->
+    <path
+        android:fillColor="#4E3629"
+        android:pathData="M20,32h8v4h-8z M20,44h8v4h-8z M20,56h8v4h-8z M20,68h8v4h-8z" />
+
+    <!-- Stylized Mind Map Center Node (Amber Accent) -->
+    <path
+        android:fillColor="#D48C47"
+        android:pathData="M54 36 a8 8 0 1 0 0.001 16.001 a8 8 0 1 0 -0.001 -16.001 z" />
+
+    <!-- Left Sprout Node -->
+    <path
+        android:fillColor="#4E3629"
+        android:pathData="M38 60 a5 5 0 1 0 0.001 10.001 a5 5 0 1 0 -0.001 -10.001 z" />
+
+    <!-- Right Sprout Node -->
+    <path
+        android:fillColor="#4E3629"
+        android:pathData="M70 60 a5 5 0 1 0 0.001 10.001 a5 5 0 1 0 -0.001 -10.001 z" />
+
+    <!-- Connection Vector Line (Dotted / Dashed Path indicator) -->
+    <path
+        android:strokeColor="#D48C47"
+        android:strokeWidth="2"
+        android:pathData="M42 63 L49 51 M66 63 L59 51" />
+
+    <!-- Continuous Sync Ring Looping Indicator Arrow -->
+    <path
+        android:strokeColor="#4E3629"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 64 44 A 11 11 0 1 1 44 44" />
+</vector>
